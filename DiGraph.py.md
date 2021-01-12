@@ -1,11 +1,17 @@
 This class represents the graph. 
 It implements graphInterface interface.
 
-nodes: a dict that contains all the vertexes in the graph.
-outEdges: a dict that contains all the edges that started from keys
-inEdges: a dict that contains all the edges that ended with keys
-edgesCount = counts the number of edges in the graph. (it updates according to some methods)
-mc: current version of this graph - mod count
+##  DiGraph fields:
+
+* nodes: a dict that contains all the vertexes in the graph.
+
+* outEdges: a dict that contains all the edges that started from keys
+
+* inEdges: a dict that contains all the edges that ended with keys
+
+* edgesCount = counts the number of edges in the graph. (it updates according to some methods)
+
+* mc: current version of this graph - mod count
 
 ##  DiGraph methods:
 
