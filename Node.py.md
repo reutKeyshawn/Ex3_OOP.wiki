@@ -3,21 +3,16 @@
 This class represents a single vertex of the graph.
 
 
-**Node class fields**
+## Node class fields
 
- key - the identifier of each node.
+* key - the identifier of each node.
 
- tag - for algorithms implementation
+* tag - for algorithms implementation
 
- pos - position of the vertex in the graph
+* pos - position of the vertex in the graph
 
-**Node class methods**
- set_tag(self, t):
+## Node class methods
 
- set_pos(self, pos: tuple):
+* set_tag(self, t): setter for tag
 
- get_key(self):
-
- get_pos(self):
-
- get_tag(self):
+* set_pos(self, pos: tuple): setter for pos
