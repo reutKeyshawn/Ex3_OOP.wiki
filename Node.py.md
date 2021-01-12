@@ -16,3 +16,8 @@ This class represents a single vertex of the graph.
 * set_tag(self, t): setter for tag
 
 * set_pos(self, pos: tuple): setter for pos
+
+* get_pos(self): getter for pos
+
+* get_tag(self): getter for tag
+
