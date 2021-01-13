@@ -1,4 +1,4 @@
-## Node class
+# Node class
 
 This class represents a single vertex of the graph.
 <br />
