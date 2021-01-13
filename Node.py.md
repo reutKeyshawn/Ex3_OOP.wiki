@@ -1,13 +1,13 @@
 This class represents a single vertex of the graph.
 <br />
 
-**Node class fields**
+### Node class fields
 
 * *key* - the identifier of each node.
 * *tag* - for algorithms implementation.
 * *pos* - position of the vertex.
 
-**Node class methods**
+### Node class methods
 
 * *get_key():* getter for node_id
 * *get_pos():* getter for pos
