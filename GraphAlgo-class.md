@@ -25,4 +25,4 @@ It represents a directed weighted graph Theory algorithms.
   True if the loading was successful, False if not.
 * **def plot_graph(self) -> None:** Plots the graph. using [matplotlib](https://en.wikipedia.org/wiki/Matplotlib) library.
 
-*constructor(graph)* - The constructor get [DiGraph](https://github.com/reutKeyshawn/Ex3_OOP.wiki.git).
+*constructor(graph)* - The constructor get [DiGraph](https://github.com/reutKeyshawn/Ex3_OOP/wiki/DiGraph-class).
